@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced ERP System</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>ERP<span>MAX</span></h2>
+    <ul>
+        <li class="active"><i class="fas fa-th-large"></i> Dashboard</li>
+        <li><i class="fas fa-users"></i> HR</li>
+        <li><i class="fas fa-warehouse"></i> Inventory</li>
+        <li><i class="fas fa-file-invoice-dollar"></i> Finance</li>
+        <li><i class="fas fa-shopping-bag"></i> Sales</li>
+        <li><i class="fas fa-chart-pie"></i> Analytics</li>
+        <li><i class="fas fa-cogs"></i> Settings</li>
+    </ul>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <h1>ERP Dashboard</h1>
+    <div class="user">
+        <img src="https://i.pravatar.cc/40">
+        <span>Admin</span>
+    </div>
+</div>
+
+<!-- STAT CARDS -->
+<div class="stats">
+    <div class="stat-card pink">
+        <i class="fas fa-users"></i>
+        <h3>Employees</h3>
+        <p>245</p>
+    </div>
+
+    <div class="stat-card blue">
+        <i class="fas fa-box"></i>
+        <h3>Products</h3>
+        <p>1,320</p>
+    </div>
+
+    <div class="stat-card green">
+        <i class="fas fa-dollar-sign"></i>
+        <h3>Revenue</h3>
+        <p>$78,500</p>
+    </div>
+
+    <div class="stat-card orange">
+        <i class="fas fa-shopping-cart"></i>
+        <h3>Orders</h3>
+        <p>430</p>
+    </div>
+</div>
+
+<!-- CHART + TABLE -->
+<div class="grid">
+
+    <div class="chart">
+        <h2>Monthly Sales</h2>
+        <canvas id="salesChart"></canvas>
+    </div>
+
+    <div class="table">
+        <h2>Latest Transactions</h2>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Department</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>001</td>
+                <td>Sales</td>
+                <td>$3,500</td>
+                <td class="success">Completed</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>Finance</td>
+                <td>$1,800</td>
+                <td class="pending">Pending</td>
+            </tr>
+            <tr>
+                <td>003</td>
+                <td>HR</td>
+                <td>$950</td>
+                <td class="success">Approved</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
